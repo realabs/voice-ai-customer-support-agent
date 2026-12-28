@@ -109,7 +109,7 @@ Setup in short:
 
 I'm Aleksandrs (Alex) Nosovs, a customer operations leader who builds the AI systems himself: voice and chat bots, n8n automations, Zendesk architecture, LLM-based ticket handling. Background in travel (Aviasales, App in the Air), AI apps (Prisma Labs) and mobility (JET / GoJET).
 
-Open to AI automation, CX automation and conversational AI roles in travel, live events and mobility. Reach me on [LinkedIn](https://www.linkedin.com/in/aleksnosovs/).
+Open to AI automation, CX automation and conversational AI roles. Reach me on [LinkedIn](https://www.linkedin.com/in/aleksnosovs/).
 
 ## License
 
