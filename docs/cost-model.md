@@ -16,7 +16,7 @@ Every layer is billed per minute of conversation (plus a small fixed fee for the
 | n8n (self-hosted) | Server you already run | Fixed, near zero |
 | Zendesk | Existing seats | No extra cost |
 
-In our setup, a minute of conversation came out at roughly **$0.15-0.20 all-in**, which matches the commonly quoted range for Vapi-based stacks. Speech-to-text was the cheapest line by far, even though transcription quality decides whether everything else works.
+The price of a minute depends on the voice, the model, the country and the number type, so measure it on your own calls. In our setup, speech-to-text was the cheapest line by far, even though transcription quality decides whether everything else works.
 
 Prices change. Check each vendor's current pricing for your country and number type before you plan.
 
