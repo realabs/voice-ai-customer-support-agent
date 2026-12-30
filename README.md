@@ -27,13 +27,15 @@ So I treated "we need a call center" as a design constraint instead of a procure
 | Monthly cost | $2,500 | ~$100 |
 | Coverage | Limited hours | 24/7 |
 | Languages | Spanish | Spanish, English, Portuguese, Russian |
-| Calls resolved without a human | n/a | **~85%** |
+| Calls handled without a human | n/a | **67%** on average since May 2026 (90% in the best week) |
 | Average call | n/a | 2-3 minutes |
 | Time to launch | Procurement + onboarding | 3 weeks, one person |
 
-"Resolved" means the issue was actually fixed (ride ended, balance explained, refund status given), not that the call simply ended. The other ~15% become a Zendesk case with the full transcript, so the human agent never starts cold.
+"Handled without a human" means the call was not passed to the support team. It does not prove that the problem was fixed: some people hang up or call again. The other calls go to a Zendesk case with a summary, so the human agent does not start cold.
 
-![Results: 85% resolved without a human, 24/7, ~$100/month, 3 weeks](docs/assets/results.png)
+*Updated December 2026: an earlier version said ~85%. I rechecked it against the full call logs.*
+
+![Results: 67% of calls handled without a human on average since May, 24/7, ~$100/month, 3 weeks](docs/assets/results.png)
 
 The economics hold for low to mid call volumes. Every layer is usage-priced, so this is not a drop-in replacement for a large call center.
 

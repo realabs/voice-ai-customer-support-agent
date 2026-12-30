@@ -18,7 +18,7 @@ Other details in the same family: brand names misheard by speech-to-text (add th
 
 ## 3. Measure resolution, not call endings
 
-An 85% deflection rate means nothing if half of those callers hung up frustrated. We count a call as resolved only when the issue was actually handled: ride ended, balance explained, refund status given. Everything else is either an escalation or a failure to investigate.
+At first we counted a call as resolved when it was not passed to the support team. That number looks good, but it hides people who hung up or called again. If I started today, I would count a call as resolved only when the action is confirmed in the system, the caller got an answer before the call ended, and there is no new contact about the same problem within 7 days.
 
 ## 4. Handoff rules take longer to settle than anything else
 
